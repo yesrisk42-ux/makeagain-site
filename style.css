@@ -12,7 +12,7 @@ header{background:var(--k);color:#fff;position:sticky;top:0;z-index:5}
 header .wrap{display:flex;align-items:center;gap:8px 24px;padding-block:12px;flex-wrap:wrap}
 .logo{font:26px "Black Han Sans",sans-serif;text-decoration:none;color:#fff}
 .menu{display:flex;flex-wrap:wrap;gap:2px 4px;flex:1}
-.menu a{white-space:nowrap;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px;color:#e6e2d6}
+.menu a{flex-shrink:0;white-space:nowrap;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px;color:#e6e2d6}
 .menu a:hover{background:#2a2720}
 .menu a[aria-current=page]{background:var(--y);color:var(--k);font-weight:700}
 .tag{font-size:12px;font-weight:700;background:var(--y);color:var(--k);padding:3px 10px;border-radius:999px;white-space:nowrap}
