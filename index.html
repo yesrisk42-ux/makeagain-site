@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>외국인 건설근로자 다국어 안전교육 | makeagain</title>
+<meta name="description" content="건설현장 외국인 근로자가 모국어로 듣는 안전교육 서비스를 준비하고 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">makeagain</a>
+    <nav class="menu" aria-label="주 메뉴"><a href="index.html" aria-current="page">홈</a><a href="service.html">서비스 소개</a><a href="contents.html">교육 콘텐츠</a><a href="how.html">이용 방법</a><a href="pricing.html">요금</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">문의</a></nav>
+    <span class="tag">오픈 준비 중</span>
+  </div>
+</header>
+<div class="hazard" aria-hidden="true"></div>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>모국어로 듣는 안전교육,<br>곧 시작합니다</h1>
+    <p class="sub">건설현장 외국인 근로자가 자기 나라 말로 안전 수칙을 듣고, 사업주는 교육 기록을 쉽게 남길 수 있는 서비스를 준비하고 있습니다.</p>
+    <div class="say">
+      <div class="q" id="sayQ" aria-live="polite">모국어로 듣고, 안전하게 일하세요</div>
+      <div class="langs" id="langs" role="group" aria-label="언어 선택"></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <h2>둘러보기</h2>
+    <div class="grid">
+      <a class="card" href="service.html"><h3>서비스 소개</h3><p>사업주의 자체 안전교육을 돕는 다국어 콘텐츠와 기록 관리</p><span class="more">보기 →</span></a>
+      <a class="card" href="contents.html"><h3>교육 콘텐츠</h3><p>추락, 낙하물, 장비, 폭염, 화재 등 주제별 짧은 영상</p><span class="more">보기 →</span></a>
+      <a class="card" href="how.html"><h3>이용 방법</h3><p>근로자는 QR로 수강하고, 사업주는 기록을 확인합니다</p><span class="more">보기 →</span></a>
+      <a class="card" href="pricing.html"><h3>요금</h3><p>현장 규모에 맞춘 요금제를 준비하고 있습니다</p><span class="more">보기 →</span></a>
+      <a class="card" href="faq.html"><h3>자주 묻는 질문</h3><p>법정교육 인정, 기초안전보건교육 등</p><span class="more">보기 →</span></a>
+      <a class="card" href="contact.html"><h3>문의</h3><p>도입 상담과 제휴 문의</p><span class="more">보기 →</span></a>
+    </div>
+  </div>
+</section>
+<script>
+const L=[['한국어','ko','모국어로 듣고, 안전하게 일하세요'],['Tiếng Việt','vi','Nghe bằng tiếng mẹ đẻ, làm việc an toàn'],['中文','zh','用母语听，安全地工作'],["O'zbekcha",'uz',"Ona tilingizda tinglang, xavfsiz ishlang"],['ภาษาไทย','th','ฟังด้วยภาษาของคุณ ทำงานอย่างปลอดภัย'],['English','en','Learn in your language, work safely']];
+const box=document.getElementById('langs'),q=document.getElementById('sayQ');
+L.forEach((l,i)=>{const b=document.createElement('button');b.type='button';b.textContent=l[0];b.setAttribute('aria-pressed',i===0);b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));q.textContent=l[2];q.lang=l[1];};box.append(b);});
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <span>makeagain · 외국인 건설근로자 다국어 안전교육 (오픈 준비 중)</span>
+    <span>이용약관 · 개인정보처리방침 · 사업자 정보 — 준비 중</span>
+  </div>
+</footer>
+</body>
+</html>
