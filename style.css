@@ -27,7 +27,12 @@ a{color:inherit}
 .skip:focus{left:16px;top:8px;background:var(--paper);padding:6px 10px;z-index:10}
 
 /* 머리글 */
-.site-head{border-bottom:1px solid var(--rule);background:var(--paper)}
+html{scroll-behavior:smooth}
+.site-head{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--rule);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.nav{position:relative}
+.nav-ind{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--green);transition:transform .35s ease,width .35s ease;pointer-events:none}
+.nav a{transition:color .2s}
+.nav a[aria-current=location]{color:var(--ink);font-weight:700}
 .site-head .wrap{display:flex;align-items:center;gap:10px 36px;min-height:68px;flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:.22em;text-decoration:none;font-weight:700;font-size:23px;letter-spacing:-.025em;line-height:1}
 .wm-make{color:var(--ink)}
@@ -38,7 +43,11 @@ a{color:inherit}
 .nav{display:flex;gap:4px 22px;flex:1;font-size:15px}
 .nav a{text-decoration:none;color:var(--muted);padding-block:22px 20px;border-bottom:3px solid transparent;white-space:nowrap;flex-shrink:0}
 .nav a:hover{color:var(--ink)}
-.nav a[aria-current=page]{color:var(--ink);font-weight:700;border-bottom-color:var(--green)}
+.section.tint{background:var(--concrete)}
+.section.tint + .section,.section + .section.tint{border-top:0}
+.section-head{margin-bottom:clamp(24px,3vw,36px)}
+.section-head h2{font-size:clamp(28px,3.6vw,42px)}
+.section-head p{color:var(--muted);margin-top:10px;font-size:18px;max-width:40em}
 .status{font-size:13px;color:var(--muted);white-space:nowrap}
 .status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--helmet);margin-right:7px;vertical-align:1px}
 
@@ -136,4 +145,5 @@ a.row:hover .row-title{color:var(--green)}
   .table tr{display:block;border-bottom:1px solid var(--rule);padding:12px 0}
   .table th,.table td{display:block;border:0;padding:2px 0}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.nav::-webkit-scrollbar{display:none}
