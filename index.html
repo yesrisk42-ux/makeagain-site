@@ -5,54 +5,80 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>외국인 건설근로자 다국어 안전교육 | makeagain</title>
 <meta name="description" content="건설현장 외국인 근로자가 모국어로 듣는 안전교육 서비스를 준비하고 있습니다.">
+<meta name="theme-color" content="#1c2a33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='5' fill='%230a7a4b'/%3E%3Cpath d='M11 5h6v6h6v6h-6v6h-6v-6H5v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<header>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-head">
   <div class="wrap">
-    <a class="logo" href="index.html">makeagain</a>
-    <nav class="menu" aria-label="주 메뉴"><a href="index.html" aria-current="page">홈</a><a href="service.html">서비스 소개</a><a href="contents.html">교육 콘텐츠</a><a href="how.html">이용 방법</a><a href="pricing.html">요금</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">문의</a></nav>
-    <span class="tag">오픈 준비 중</span>
+    <a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="5" fill="#0a7a4b"/><path d="M11 5h6v6h6v6h-6v6h-6v-6H5v-6h6z" fill="#fff"/></svg> makeagain</a>
+    <nav class="nav" aria-label="주 메뉴"><a href="index.html" aria-current="page">홈</a><a href="service.html">서비스 소개</a><a href="contents.html">교육 콘텐츠</a><a href="how.html">이용 방법</a><a href="pricing.html">요금</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">문의</a></nav>
+    <span class="status">오픈 준비 중</span>
   </div>
 </header>
-<div class="hazard" aria-hidden="true"></div>
-<main>
+<main id="main">
 <section class="hero">
   <div class="wrap">
-    <h1>모국어로 듣는 안전교육,<br>곧 시작합니다</h1>
-    <p class="sub">건설현장 외국인 근로자가 자기 나라 말로 안전 수칙을 듣고, 사업주는 교육 기록을 쉽게 남길 수 있는 서비스를 준비하고 있습니다.</p>
-    <div class="say">
-      <div class="q" id="sayQ" aria-live="polite">모국어로 듣고, 안전하게 일하세요</div>
-      <div class="langs" id="langs" role="group" aria-label="언어 선택"></div>
+    <div>
+      <h1>안전 수칙을,<br>일하는 사람의 말로</h1>
+      <p class="lede">건설현장 외국인 근로자가 자기 나라 말로 안전 수칙을 듣고, 사업주는 교육 기록을 한곳에 남기는 서비스를 준비하고 있습니다.</p>
+      <div class="actions">
+        <a class="button primary" href="service.html">서비스 알아보기</a>
+        <a class="button plain" href="contact.html">도입 문의</a>
+      </div>
     </div>
+    <figure class="sign" style="margin:0">
+      <div class="sign-top">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#fff"/><path d="M12 6h6v6h6v6h-6v6h-6v-6H6v-6h6z" fill="#0a7a4b"/></svg>
+        오늘의 안전 수칙
+      </div>
+      <div class="sign-body">
+        <p class="sign-text" id="signText" lang="ko" aria-live="polite">2미터 이상 올라가면 안전대 고리부터 거세요.</p>
+        <div class="langs" id="langs" role="group" aria-label="언어 바꾸기"></div>
+        <figcaption class="sign-note">언어를 눌러 보세요. 예시 문장이며 원어민 검수 전입니다.</figcaption>
+      </div>
+    </figure>
   </div>
 </section>
 <section class="section">
-  <div class="wrap">
-    <h2>둘러보기</h2>
-    <div class="grid">
-      <a class="card" href="service.html"><h3>서비스 소개</h3><p>사업주의 자체 안전교육을 돕는 다국어 콘텐츠와 기록 관리</p><span class="more">보기 →</span></a>
-      <a class="card" href="contents.html"><h3>교육 콘텐츠</h3><p>추락, 낙하물, 장비, 폭염, 화재 등 주제별 짧은 영상</p><span class="more">보기 →</span></a>
-      <a class="card" href="how.html"><h3>이용 방법</h3><p>근로자는 QR로 수강하고, 사업주는 기록을 확인합니다</p><span class="more">보기 →</span></a>
-      <a class="card" href="pricing.html"><h3>요금</h3><p>현장 규모에 맞춘 요금제를 준비하고 있습니다</p><span class="more">보기 →</span></a>
-      <a class="card" href="faq.html"><h3>자주 묻는 질문</h3><p>법정교육 인정, 기초안전보건교육 등</p><span class="more">보기 →</span></a>
-      <a class="card" href="contact.html"><h3>문의</h3><p>도입 상담과 제휴 문의</p><span class="more">보기 →</span></a>
+  <div class="wrap split">
+    <div>
+      <h2>둘러보기</h2>
+      <p class="intro">오픈 전이라 각 메뉴에는 큰 틀만 있습니다.</p>
     </div>
+    <ul class="rows">
+      <li><a class="row" href="service.html"><span class="row-title">서비스 소개</span><span class="row-desc">사업주가 직접 하는 안전교육을 다국어 콘텐츠와 기록 관리로 돕습니다</span></a></li>
+      <li><a class="row" href="contents.html"><span class="row-title">교육 콘텐츠</span><span class="row-desc">추락, 낙하물, 장비, 폭염, 화재 등 주제별 짧은 영상</span></a></li>
+      <li><a class="row" href="how.html"><span class="row-title">이용 방법</span><span class="row-desc">근로자는 QR로 수강하고, 사업주는 기록을 확인합니다</span></a></li>
+      <li><a class="row" href="pricing.html"><span class="row-title">요금</span><span class="row-desc">현장 규모에 맞춘 요금제</span><span class="pending">준비 중</span></a></li>
+      <li><a class="row" href="faq.html"><span class="row-title">자주 묻는 질문</span><span class="row-desc">법정교육 인정, 기초안전보건교육, 지원 언어</span></a></li>
+      <li><a class="row" href="contact.html"><span class="row-title">문의</span><span class="row-desc">도입 상담과 제휴 문의</span><span class="pending">준비 중</span></a></li>
+    </ul>
   </div>
 </section>
 <script>
-const L=[['한국어','ko','모국어로 듣고, 안전하게 일하세요'],['Tiếng Việt','vi','Nghe bằng tiếng mẹ đẻ, làm việc an toàn'],['中文','zh','用母语听，安全地工作'],["O'zbekcha",'uz',"Ona tilingizda tinglang, xavfsiz ishlang"],['ภาษาไทย','th','ฟังด้วยภาษาของคุณ ทำงานอย่างปลอดภัย'],['English','en','Learn in your language, work safely']];
-const box=document.getElementById('langs'),q=document.getElementById('sayQ');
-L.forEach((l,i)=>{const b=document.createElement('button');b.type='button';b.textContent=l[0];b.setAttribute('aria-pressed',i===0);b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));q.textContent=l[2];q.lang=l[1];};box.append(b);});
+const L=[
+ ['한국어','ko','2미터 이상 올라가면 안전대 고리부터 거세요.'],
+ ['Tiếng Việt','vi','Từ 2 mét trở lên, hãy móc dây an toàn trước.'],
+ ['中文','zh','两米以上作业，先挂好安全带挂钩。'],
+ ["Oʻzbekcha",'uz','2 metrdan yuqorida avval xavfsizlik kamarini ilib oling.'],
+ ['ภาษาไทย','th','สูงเกิน 2 เมตร ต้องเกี่ยวตะขอเข็มขัดนิรภัยก่อน'],
+ ['English','en','Above two meters, hook your safety harness first.']
+];
+const box=document.getElementById('langs'),t=document.getElementById('signText');
+L.forEach((l,i)=>{const b=document.createElement('button');b.type='button';b.textContent=l[0];b.lang=l[1];b.setAttribute('aria-pressed',i===0);
+ b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));t.textContent=l[2];t.lang=l[1];};box.append(b);});
 </script>
 </main>
-<footer>
+<footer class="site-foot">
   <div class="wrap">
-    <span>makeagain · 외국인 건설근로자 다국어 안전교육 (오픈 준비 중)</span>
-    <span>이용약관 · 개인정보처리방침 · 사업자 정보 — 준비 중</span>
+    <span><strong>makeagain</strong> 외국인 건설근로자 다국어 안전교육 서비스를 준비하고 있습니다.</span>
+    <span>이용약관, 개인정보처리방침, 사업자 정보는 오픈 전에 게시합니다.</span>
   </div>
 </footer>
 </body>
