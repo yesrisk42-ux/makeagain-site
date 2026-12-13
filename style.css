@@ -147,3 +147,13 @@ a.row:hover .row-title{color:var(--green)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 .nav::-webkit-scrollbar{display:none}
+
+/* 교육 콘텐츠: 누르면 수칙이 펼쳐지는 주제 목록 */
+.faq.topics{max-width:none}
+.topics summary{display:grid;grid-template-columns:minmax(0,12em) minmax(0,9em) minmax(0,1fr);gap:4px 28px;align-items:baseline;padding-right:44px}
+.topic-risk,.topic-line{font-weight:400;font-size:16px;color:var(--muted)}
+.topic-body{padding:0 0 24px}
+.topic-body ul{margin:0 0 14px;padding-left:1.2em}
+.topic-body li{margin-bottom:4px}
+.note a{color:var(--green-dark)}
+@media (max-width:640px){.topics summary{grid-template-columns:minmax(0,1fr)}}
