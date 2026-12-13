@@ -157,3 +157,4 @@ a.row:hover .row-title{color:var(--green)}
 .topic-body li{margin-bottom:4px}
 .note a{color:var(--green-dark)}
 @media (max-width:640px){.topics summary{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){#guide .table td:last-child::before{content:"인터넷 교육: ";color:var(--muted)}}
